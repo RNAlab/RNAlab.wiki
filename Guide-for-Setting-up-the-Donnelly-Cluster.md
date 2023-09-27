@@ -1,6 +1,4 @@
-# Setting up the Donnelly Cluster
-
-## Part A: Review Wiki
+# Part A: Review Wiki
 
 While connected to the network at the lab, take some time to review the wiki for best practices when using the clusters: http://itwiki.ccbr.utoronto.ca/index.php/Clusters
 
@@ -14,7 +12,7 @@ Other things to note:
 - All compute nodes used same disk storage, writing data on any nodes will be accessible by any other
 - For other IT help, contact: jeffs.liu@utoronto.ca
 
-## Part B: Set-up while using office network
+# Part B: Set-up while using office network
 
 The first thing you need to do is SSH into the master node of the clusters for the first time.
 Open up terminal or a command prompt and type in this command:
@@ -55,7 +53,7 @@ ssh {username}@boltzmann.ccbr.utoronto.ca
 
 Then change your password as described above.
 
-### Transfer VPN File from the cluster to your local machine
+## Transfer VPN File from the cluster to your local machine
 
 From your local machine run the following:
 
@@ -65,7 +63,7 @@ scp {username}@dc01.ccbr.utoronto.ca:/home/rnalab/{username}/{name of zip file o
 
 Note, you can copy the vpn files from any of the clusters.
 
-### SSH into Cluster from VS Code
+## SSH into Cluster from VS Code
 
 Install VS Code and `Remote-ssh` [extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) if needed.
 
@@ -86,17 +84,17 @@ After saving, connect to the host using Remote-SSH (`>Remote-SSH:Connect to Host
 
 Initial setup of the VS Code connection client may take a while (~5 min or more). If it times out, try again or increase the connection limit in your VSCode configuration. After the initial setup you'll be able to connect much faster.
 
-### Job manangement
+## Job manangement
 
 Review the wiki for submitting jobs and policies around job management: http://itwiki.ccbr.utoronto.ca/index.php/Clusters#Cluster_scripts_and_job_policy
 
 In particular, note that it's not advised to use the master node for running scripts or jobs.
 
-## Part C: VPN account and client installation
+# Part C: VPN account and client installation
 
 You need the VPN file with certificates/keys/configs. So either its been sent to your secondary email address or you followed the steps above to downloaded it from the cluster.
 
-### VPN Client Installation
+## VPN Client Installation
 
 1). Download and install the latest stable Tunnelblick with the link given to you. After that, here are the steps for setup:
 
