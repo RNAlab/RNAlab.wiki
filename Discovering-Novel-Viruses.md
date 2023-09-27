@@ -1,4 +1,4 @@
-## Introduction
+# Introduction
 
 The global virome is enormous and only a fraction of it has been characterized and annotated. This guide will outline steps to characterize and annotate an unknown virus isolate.
 
@@ -32,7 +32,7 @@ In this case, your virus' original source is this SRA hit that can be seen here.
 
 If your virus is not found in the SRA database or in palmDB, then your virus is truly unknown and hasn't been uplaoded to any database before. So, what you should do is gather the reads in .fastq format that you must have gotten from the seqeuncer and head to the next step: Assembly
 
-## Assemble the Reads to Create a Library for the Virus
+# Assemble the Reads to Create a Library for the Virus
 
 Current sequencing technologies cannot read the whole genome at once. It reads small pieces of mean length between 50–300 bases (next-generation sequencing/short reads). These short pieces are called **reads**. 
 
@@ -65,9 +65,9 @@ You should probably use [diamond2](https://github.com/bbuchfink/diamond) for ali
 You then need to make sure that this is the entire genome by finding the 3' and 5' signatures on both ends.
 If on ORF finder you get full open reading frames which don't get interrupted by the end of the contig, then you can be pretty sure that it is the full genome.
 
-## Genome Annotation
+# Genome Annotation
 
-### Find the domains in the the virus
+### Find the domains in the virus
 
 Search InterPro with your ORFs to find out the potential proteins that are being created. Also, BLAST each ORF to confirm the type of protein being created. 
 
@@ -137,7 +137,7 @@ This is the 5' end of the genome and the colours represent the type of strand. H
 ![image](https://user-images.githubusercontent.com/72664748/236890601-0f03de47-95b3-41a5-8201-f3f8f867fb35.png)
 
 
-## Phylogenetics
+# Phylogenetics
 
 Start by Running the RdRP ORF of the virus through NCBI's BLAST
 
@@ -163,7 +163,7 @@ Run those aligned files through IQTree2 to get the phylogenies for each gene.
 
 [Colab for running IQTree](https://colab.research.google.com/drive/1bTnBE6j__bQVUjlGIqIb05WVVnwgVlDD)
 
-## View the Phylogenies in Dendroscope and compare them
+# View the Phylogenies in Dendroscope
 
 ![image](https://user-images.githubusercontent.com/72664748/236891187-44a4f675-eb83-45b4-a2ef-1283e307428e.png)
 
