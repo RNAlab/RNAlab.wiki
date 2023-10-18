@@ -2,6 +2,8 @@
 
 While connected to the network at the lab, take some time to review the wiki for best practices when using the clusters: http://itwiki.ccbr.utoronto.ca/index.php/Clusters
 
+You will need to make note of the hostname of the master node for the DC cluster.
+
 Other things to note:
 
 - Lab has shared memory with total capacity of 3TB
@@ -18,7 +20,7 @@ The first thing you need to do is SSH into the master node of the clusters for t
 Open up terminal or a command prompt and type in this command:
 
 ```bash
-ssh {username}@dc01.ccbr.utoronto.ca
+ssh {username}@{DC node}
 ```
 
 Your initial password is `changeit`, use that to log-in.
@@ -42,13 +44,13 @@ exit
 Then ssh into the RC/Boltzman cluster:
 
 ```bash
-ssh {username}@rc01.ccbr.utoronto.ca
+ssh {username}@{RC node}
 ```
 
 or
 
 ```bash
-ssh {username}@boltzmann.ccbr.utoronto.ca
+ssh {username}@{Boltzmann node}
 ```
 
 Then change your password as described above.
@@ -58,7 +60,7 @@ Then change your password as described above.
 From your local machine run the following:
 
 ```bash
-scp {username}@dc01.ccbr.utoronto.ca:/home/rnalab/{username}/{name of zip file on cluster}.zip /{Local directory}
+scp {username}@{DC node}:/home/rnalab/{username}/{name of zip file on cluster}.zip /{Local directory}
 ```
 
 Note, you can copy the vpn files from any of the clusters.
@@ -75,8 +77,8 @@ Open the Remote-ssh config file:
 In your config file paste this config
 
 ```yml
-Host dc01.ccbr.utoronto.ca
-HostName dc01.ccbr.utoronto.ca
+Host {DC node}
+HostName {DC node}
 User {your username}
 ```
 
