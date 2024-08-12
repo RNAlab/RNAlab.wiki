@@ -19,17 +19,17 @@ _Contributors: Jessica Shen (Sept 2024), Bobby Valencia (Sept 2023)_
 
 # Donnelly Centre & Lab Info
 
-### Fob access (for accessing lab space and building after hours):
+### Fob access (for accessing lab space and building after hours)
 * Fill out Donnelly Centre Access Request Authorization Form with required info
 * Paper forms are available in “Stationery” drawer under the big fern
 * Takes about 1-2 business days, pickup at Campus Police (21 Sussex Ave)
-### General floor information:
+### General floor information
 * Bathrooms and espresso machine (tutorial available by request) by the lunch hub
 * Meeting room (612) is bookable for events (social, meetings)
      - CC Artem or Jess when booking
 * Wet lab rules do not apply in the 6th floor office space, but do apply in the rooms leading from the main hallway (Donnelly Sequencing Centre)
 * Lab printer can be access by connecting to the lab ethernet (wire should be connected to monitor by default)
-###  Slack channel use:
+###  Slack channel use
 * Create a place to share and discuss your project and data with Artem and the other rotons
  to help each other learn
 * Think of it as a “digitized lab book” to track your progress and data – useful to record every step taken in a thread on Slack for discussion and reference purposes, don’t worry about having a final product to show!
@@ -41,7 +41,7 @@ _Contributors: Jessica Shen (Sept 2024), Bobby Valencia (Sept 2023)_
 * Times subject to change during fall/winter semester
 
 # Computational Backend
-### Login to lab Wi-Fi for access to Donnelly Centre network:
+### Login to lab Wi-Fi for access to Donnelly Centre network
 * Wi-Fi Network Details:
      - Name: rnalab_2.4 or rnalab_5.0
      - Password: DNAis0verr4t3d!
