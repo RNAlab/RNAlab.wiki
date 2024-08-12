@@ -8,13 +8,13 @@ _Contributors: Jessica Shen (Sept 2024), Bobby Valencia (Sept 2023)_
 
 # Lab Pre-requisites
 
-### Reading: 
+### Reading 
 * [Strong Inference](https://www2.clarku.edu/faculty/pbergmann/SCEP/Platt%201964.pdf)
-### Listening: 
+### Listening
 * [Translation](https://radiolab.org/podcast/translation)
      - [TLDL version](https://radiolab.org/podcast/creation-translation)
 * [Golden Goose](https://open.spotify.com/episode/670IKGZUXepiiTHE2qodpt?si=UrMMlRlqToO4lCi2tKp0iQ&dd=1)
-### Watching: 
+### Watching
 * [Protein synthesis: an epic on the cellular level](https://youtu.be/u9dhO0iCLww?t=199)
 
 # Donnelly Centre & Lab Info
