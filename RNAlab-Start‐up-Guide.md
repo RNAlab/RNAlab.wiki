@@ -44,7 +44,7 @@ _Contributors: Jessica Shen (Sept 2024), Bobby Valencia (Sept 2023)_
 ### Login to lab Wi-Fi for access to Donnelly Centre network
 * Wi-Fi Network Details:
      - Name: rnalab_2.4 or rnalab_5.0
-     - Password: DNAis0verr4t3d!
+     - Password: [Search Slack]
 * Email Jeff Liu and CC Artem for access and setup on Donnelly Centre cluster and VPN accounts
      - See [Guide for setting up compute clusters](https://github.com/RNAlab/RNAlab/wiki/Guide-for-setting-up-compute-clusters) for more info
 * AWS account inquiries and setup questions go to Luke
