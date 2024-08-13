@@ -132,8 +132,8 @@ _Contributors: Jessica Shen (Sept 2024), Bobby Valencia (Sept 2023)_
      - Viral RdRp identification
 * IGV
      - https://igv.org/doc/desktop/
-* Snapgene (30 day free trial)
-     - https://www.snapgene.com/
+* Snapgene (~~30 day free trial~~ free!)
+     - https://www.snapgene.com/snapgene-viewer
 * Colabfold
      - https://github.com/sokrypton/ColabFold 
      - User-friendly interface for Alphafold protein structure prediction
