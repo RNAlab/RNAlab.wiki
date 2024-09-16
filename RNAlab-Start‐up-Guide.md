@@ -48,6 +48,7 @@ _Contributors: Jessica Shen (Sept 2024), Bobby Valencia (Sept 2023)_
 * Email Jeff Liu and CC Artem for access and setup on Donnelly Centre cluster and VPN accounts
      - See [Guide for setting up compute clusters](https://github.com/RNAlab/RNAlab/wiki/Guide-for-setting-up-compute-clusters) for more info
 * AWS account inquiries and setup questions go to Luke
+* Set up [Serratus SQL connection](https://github.com/ababaian/serratus/wiki/SQL-Schema#overview)
 
 # Roton Social
 ### Social organization
