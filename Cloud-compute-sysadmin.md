@@ -22,7 +22,7 @@ Review [available reports](https://us-east-1.console.aws.amazon.com/costmanageme
 
 Add email to [cost anomaly notifications](https://us-east-1.console.aws.amazon.com/costmanagement/home?region=us-east-1#/anomaly-detection/overview?activeTab=subscriptions)
 
-Add email to [budget notifications (test)](https://us-east-1.console.aws.amazon.com/billing/home?region=us-east-1#/budgets/details?name=Last month auto budget) 
+Add email to [budget notifications](https://us-east-1.console.aws.amazon.com/billing/home?region=us-east-1#/budgets/details?name=Last month auto budget) 
 
 ### Important reminders
 
