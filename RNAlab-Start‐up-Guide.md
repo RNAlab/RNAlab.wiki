@@ -40,6 +40,10 @@ _Contributors: Jessica Shen (Sept 2024), Bobby Valencia (Sept 2023)_
 * Journal Club every other week Friday at 12pm
 * Times subject to change during fall/winter semester
 
+### RNALab Google Group for CCBR Emails
+
+Ask Artem or Luke to be added: https://groups.google.com/g/rnabased-lifeforms
+
 # Computational Backend
 ### Login to lab Wi-Fi for access to Donnelly Centre network
 * Wi-Fi Network Details:
