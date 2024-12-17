@@ -43,6 +43,17 @@ _Contributors: Jessica Shen (Sept 2024), Bobby Valencia (Sept 2023)_
 
 Ask Artem or Luke to be added: https://groups.google.com/g/rnabased-lifeforms
 
+
+### RNALab website updates
+
+Open a pull request to the [RNALab repo](https://github.com/RNAlab/RNAlab) with changes or ask someone on the team to help:
+
+- Add your profile pic to [`images/hu`](https://github.com/RNAlab/RNAlab/tree/main/images/hu). Try to use a small image.
+- Add configuration to [`_data/team.yml`](https://github.com/RNAlab/RNAlab/blob/main/_data/team.yml).
+  - `current`:  controls if the profile is displayed under Current or Alumni sections
+  - `links`: Optional set of links where the key is the display name, and value is url
+
+
 # Computational Backend
 ### Login to lab Wi-Fi for access to Donnelly Centre network
 * Wi-Fi Network Details:
