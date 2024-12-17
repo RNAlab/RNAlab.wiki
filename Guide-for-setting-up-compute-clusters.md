@@ -6,12 +6,13 @@ You will need to make note of the hostname of the master node for the DC cluster
 
 Other things to note:
 
-- Lab has shared memory with total capacity of 3TB
+- Lab has shared memory with total capacity of 11TB
   - home (will backup): `/home/rnalab/{username}`
   - lab scratch folder (no backup) : `/home/rnalab/scratch`
   - lab shared folder (will backup) : `/home/rnalab/shared`
+  - We set up a RNALab-specific storage node with write access: vavilov.ccbr.utoronto.ca 
+  - All compute nodes used same disk storage, writing data on any nodes will be accessible by any other
 - Output from jobs is written to `pbs-output`
-- All compute nodes used same disk storage, writing data on any nodes will be accessible by any other
 - For other IT help, contact: jeffs.liu@utoronto.ca
 
 # Part B: Set-up while using office network
