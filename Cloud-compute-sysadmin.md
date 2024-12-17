@@ -65,3 +65,11 @@ Cost anomaly alerts [can be found here](https://portal.azure.com/#view/Microsoft
 
 Subscription account [can be found here](https://portal.azure.com/#@utoronto.onmicrosoft.com/resource/subscriptions/16baf431-7010-4eff-afb2-b0dd95f914c3/overview)
 
+
+### OpenAI
+
+Our OpenAI resources are under the [`openai-logan`](https://portal.azure.com/#@utoronto.onmicrosoft.com/resource/subscriptions/16baf431-7010-4eff-afb2-b0dd95f914c3/resourceGroups/openai-resources/providers/Microsoft.CognitiveServices/accounts/openai-logan) resource group.
+
+To get access to a model, retrieve the access token and endpoint from an existing or new [model deployment](https://ai.azure.com/resource/deployments?wsid=/subscriptions/16baf431-7010-4eff-afb2-b0dd95f914c3/resourceGroups/openai-resources/providers/Microsoft.CognitiveServices/accounts/openai-logan&tid=78aac226-2f03-4b4d-9037-b46d56c55210).
+
+
