@@ -4,7 +4,7 @@ Welcome to RNAlab! Here you will find a collection of useful information to help
 
 Please feel free to suggest changes, or ask for clarification if any information is unclear or confusing!
 
-_Contributors: Jessica Shen (Sept 2024), Bobby Valencia (Sept 2023)_
+_Contributors: Jessica Shen (Sept 2024, 2025), Bobby Valencia (Sept 2023)_
 
 # Lab Pre-requisites
 
@@ -121,6 +121,9 @@ Open a pull request to the [RNALab repo](https://github.com/RNAlab/RNAlab) with 
 * PyMOL
      - https://www.pymol.org/
      - Protein structure visualization and alignment
+* NIH BioArt
+     - https://bioart.niaid.nih.gov/
+     - Great resource for free and high quality biological illustrations/clipart, no subscription required
 
 ### Bobby’s Links
 * Biostars Handbook (recommended by Aiden)
