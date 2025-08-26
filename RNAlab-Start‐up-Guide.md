@@ -84,6 +84,8 @@ Open a pull request to the [RNALab repo](https://github.com/RNAlab/RNAlab) with 
 
 # Useful Link Collections
 ### Jessica's Link Collection
+* A casual blog post I wrote about the very basics of bioinformatic analysis
+     - [Link](https://syueqiao.github.io/cryptozoology//science/2025-08-20-ramblings-on-bioinformatics)
 * BIOL 525D (UBC Graduate-level course), good introduction to working in UNIX command line, and basic file types and software:	
      - https://ubc-biol525d.github.io/ 
      - Note that this is for eukaryotic genomes, so details will likely be different (but the fundamentals of sequencing are the same)
