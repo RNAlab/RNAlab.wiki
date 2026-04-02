@@ -20,7 +20,7 @@ _Contributors: Jessica Shen (Sept 2024, 2025), Bobby Valencia (Sept 2023)_
 # Donnelly Centre & Lab Info
 
 ### Fob access (for accessing lab space and building after hours)
-* Fill out Donnelly Centre Access Request Authorization Form with required info - online link on Slack
+* Fill out Donnelly Centre Access Request Authorization Form with required info - [link here](https://forms.office.com/Pages/ResponsePage.aspx?id=JsKqeAMvTUuQN7RtVsVSEFcFTNB1d35FtjdXG5pB4qpUQ0lQV05WWjhOVFkyVkdDMlpBRjM1T1hYMi4u)
 * Takes about 1-2 business days, pickup at Campus Police (21 Sussex Ave)
 ### General floor information
 * Bathrooms and espresso machine (tutorial available by request) by the lunch hub
