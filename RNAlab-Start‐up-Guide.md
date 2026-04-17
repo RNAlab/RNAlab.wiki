@@ -19,6 +19,20 @@ _Contributors: Jessica Shen (Sept 2024, 2025), Bobby Valencia (Sept 2023)_
 
 # Donnelly Centre & Lab Info
 
+### Onboarding (based on postdoc experience). 
+I’m not entirely sure, but I think you can start this process before your start date.
+* Contact Franco Chan (Franco.Chan@utoronto.ca). Email Franco to request onboarding documents. He will send a form to complete and sign (Artem also needs to sign). You will also need to provide: SIN and Bank information.
+* At the same time, contact the Postdoctoral Office (SGS) Email: [sgs.postdoc@utoronto.ca](mailto:sgs.postdoc@utoronto.ca). They will send an auto-reply with detailed instructions (Check your spam before following up). This step is needed to obtain: UTORid and U of T email. SGS will also share details on insurance and available services.
+* Set up payroll and ID. Once you receive your UTORid and email, send them to Franco. He will set up Payroll and Employee/student ID.
+* Building access. After you have your email and ID, you can apply for a key fob (see link below).
+
+#### Useful contacts
+* Franco Chan (HR, Dept. of Molecular Genetics) Franco.Chan@utoronto.ca
+* Yasman Mohammadzadeh (Faculty of Medicine awards) rhse.awards@utoronto.ca
+* Kitishia-Trista Cordner (Research funding officer) kitishia.cordner@utoronto.ca
+* Sarah Pickering (Postdoctoral Fellows Office) [sgs.postdoc@utoronto.ca](mailto:sgs.postdoc@utoronto.ca)
+* For general information, see: Getting Started as a Postdoctoral Fellow at the University of Toronto (https://postdoc.sgs.utoronto.ca/current-postdocs/getting-started/)
+
 ### Fob access (for accessing lab space and building after hours)
 * Fill out Donnelly Centre Access Request Authorization Form with required info - [link here](https://forms.office.com/Pages/ResponsePage.aspx?id=JsKqeAMvTUuQN7RtVsVSEFcFTNB1d35FtjdXG5pB4qpUQ0lQV05WWjhOVFkyVkdDMlpBRjM1T1hYMi4u)
 * Takes about 1-2 business days, pickup at Campus Police (21 Sussex Ave)
@@ -43,6 +57,8 @@ _Contributors: Jessica Shen (Sept 2024, 2025), Bobby Valencia (Sept 2023)_
 
 Ask Artem or Luke to be added: https://groups.google.com/g/rnabased-lifeforms
 
+### RNALab Google Calendar
+Join the Google lab calendar [link here](https://calendar.google.com/calendar/u/0?cid=cm5hYmFzZWQubGlmZWZvcm1zQGdtYWlsLmNvbQ). It is used for lab events, seminars, and deadlines. Add relevant items to help keep the lab organized.
 
 ### RNALab website updates
 
